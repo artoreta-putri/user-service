@@ -1,4 +1,4 @@
-import { NestFactory } from '@nestjs/core';
+﻿import { NestFactory } from '@nestjs/core';
 import { ValidationPipe } from '@nestjs/common';
 import { AppModule, ObserveInstrument } from './app.module.js';
 
@@ -16,8 +16,8 @@ async function bootstrap() {
     }),
   );
 
-  await app.listen(3002);
-  console.log('Product Service running on http://localhost:3001');
+  await app.listen(3001);
+  console.log('User Service running on http://localhost:3001');
 }
 
 await bootstrap();
